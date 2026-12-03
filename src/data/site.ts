@@ -4,7 +4,7 @@ export const site = {
   charla: {
     title: "Charla abierta: IA aplicada a RR.HH.",
     dateLabel: "Sábado 28 de noviembre",
-    timeLabel: "De 9.30 a 11.00",
+    timeLabel: "A las 9.30",
     place: "El Pazo Café, Balcarce 735, Salta",
     free: true,
   },

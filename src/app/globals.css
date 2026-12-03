@@ -61,3 +61,22 @@ li {
     transition: none !important;
   }
 }
+
+/* Impresión (glosario y cualquier página que se pase a PDF): sin menú ni pie, A4. */
+@media print {
+  @page {
+    size: A4;
+    margin: 16mm 18mm;
+  }
+  html,
+  body {
+    background: var(--canvas);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  body > a,
+  body > header,
+  body > footer {
+    display: none !important;
+  }
+}
