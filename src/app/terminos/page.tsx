@@ -36,9 +36,10 @@ const sections: { title: string; body: string[] }[] = [
     ],
   },
   {
-    title: "Fotos y videos",
+    title: "Fotos, videos y grabaciones",
     body: [
-      "Solo aparecés en fotos o videos que publiquemos si lo aceptaste en el formulario. La sede del evento también puede publicarlos. Si después cambiás de opinión, escribinos y los sacamos.",
+      "Las charlas online se graban. Podés participar con la cámara y el micrófono apagados.",
+      "En los eventos presenciales, solo aparecés en fotos o videos que publiquemos si lo aceptaste en el formulario. La sede del evento también puede publicarlos. Si después cambiás de opinión, escribinos y los sacamos.",
     ],
   },
   {
@@ -70,7 +71,7 @@ export default function TermsPage() {
           </section>
         ))}
       </div>
-      <p className="mt-12 text-[14px] text-muted">Última actualización: 13 de noviembre de 2026.</p>
+      <p className="mt-12 text-[14px] text-muted">Última actualización: 10 de diciembre de 2026.</p>
     </Container>
   );
 }
